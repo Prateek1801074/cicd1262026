@@ -1,2 +1,3 @@
 ne file created in feture branch
 second commit in feature
+conflict feature changes
